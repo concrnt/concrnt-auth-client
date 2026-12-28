@@ -28,12 +28,12 @@
 		"typecheck": "tsc -p tsconfig.json --noEmit"
 	},
 	"dependencies": {
-		"@noble/curves": "^2.5.0",
-		"@noble/hashes": "^2.5.0",
+		"@noble/curves": "^2.5.2",
+		"@noble/hashes": "^2.5.1",
 		"@scure/base": "^2.5.1"
 	},
 	"devDependencies": {
-		"oxlint": "^1.98.0",
+		"oxlint": "^1.99.0",
 		"typescript": "~7.1.2",
 		"vitest": "^5.1.2"
 	},
